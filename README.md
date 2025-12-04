@@ -1,52 +1,92 @@
-<<<<<<< HEAD
+# TugasPBP - Firebase & AsyncStorage Implementation
 
-# Welcome to your Expo app 👋
+A React Native application built with [Expo](https://expo.dev) that demonstrates the integration of Firebase services with local AsyncStorage for data persistence and management.
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Project Overview
 
-## Get started
+This project is an assignment (Tugas PBP) focusing on:
 
-1. Install dependencies
+- **Firebase Integration**: Cloud services for authentication, database, and real-time data synchronization
+- **AsyncStorage**: Local data persistence for offline capabilities and caching
+- **React Native**: Cross-platform mobile development using Expo
 
-   ```bash
-   npm install
-   ```
+## Prerequisites
 
-2. Start the app
+Before you begin, ensure you have installed:
 
-   ```bash
-   npx expo start
-   ```
+- [Node.js](https://nodejs.org/) (v14 or higher)
+- [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
+- [Expo CLI](https://docs.expo.dev/get-started/installation/)
 
-In the output, you'll find options to open the app in a
+## Getting Started
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+### 1. Install Dependencies
 
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### 2. Configure Firebase
 
-## Learn more
+Create a Firebase project and add your configuration file to the project. Update your Firebase credentials in the appropriate configuration file.
 
-To learn more about developing your project with Expo, look at the following resources:
+### 3. Start the Development Server
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npx expo start
+```
 
-## Join the community
+### 4. Run the App
 
-Join our community of developers creating universal apps.
+Choose one of the following options to run your app:
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- **Android Emulator**: Press `a` in the terminal (requires [Android Studio](https://developer.android.com/studio))
+- **iOS Simulator**: Press `i` in the terminal (macOS only, requires [Xcode](https://developer.apple.com/xcode/))
+- **Expo Go**: Scan the QR code with the [Expo Go](https://expo.dev/go) mobile app on your physical device
+
+## Project Structure
+
+```
+TugasPBP/
+├── app/                 # Main app directory (file-based routing)
+├── assets/             # Images, fonts, and other assets
+├── components/         # Reusable React components
+├── screens/            # Screen components
+├── services/           # Firebase and AsyncStorage services
+├── README.md           # This file
+└── package.json        # Project dependencies
+```
+
+## Features
+
+- Firebase authentication and database integration
+- Local data persistence using AsyncStorage
+- Real-time data synchronization
+- Offline data access and caching
+
+## Available Scripts
+
+- `npm start` - Start the Expo development server
+- `npm run android` - Run on Android emulator
+- `npm run ios` - Run on iOS simulator
+- `npm run reset-project` - Reset the project to a blank state
+
+## Learn More
+
+- [Expo Documentation](https://docs.expo.dev/)
+- [Firebase Documentation](https://firebase.google.com/docs)
+- [React Native AsyncStorage](https://react-native-async-storage.github.io/async-storage/)
+- [React Native Documentation](https://reactnative.dev/)
+
+## Troubleshooting
+
+If you encounter any issues:
+
+1. Clear the cache: `npm install` and `expo start -c`
+2. Check your Firebase configuration
+3. Ensure all dependencies are properly installed
+4. Review the Expo documentation for platform-specific issues
+
+## Support
+
+For questions or issues, refer to the official documentation or community resources listed above.
